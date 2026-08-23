@@ -1,0 +1,28 @@
+# Licensed fonts are never committed. See fonts/README.md.
+fonts/*
+!fonts/README.md
+!fonts/.gitkeep
+
+# Node and Remotion
+node_modules/
+out/
+.remotion/
+*.log
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Generated pipeline artifacts (briefs, styleframes, renders)
+artifacts/
+*.mp4
+*.mov
+
+# OS and editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local review scratch (never committed)
+.review/
