@@ -25,7 +25,7 @@ The spike produced two readable 1080×1920 stills for the fixed quote, paused fo
 - Render smoke output: 457,939 bytes
 - Determinism: two full final renders produced the same SHA-256, `ec3b5488ae077c1a5b8cbe60c3eb309f21065229743d09b6a14a41632e34d09d`
 - Clean-install check: a separate empty temporary directory installed 255 packages from `bun.lock` with `bun install --frozen-lockfile`; tests, typecheck, and Remotion bundling passed there
-- Studio listener: direct startup could not be proven in the managed environment because its sandbox exposed no ports and the required localhost-listener permission was rejected; the clean-install bundle itself compiled successfully
+- Studio listener: direct startup was blocked in the managed local environment because its sandbox exposed no ports; the clean-install GitHub Actions job started Studio successfully and completed the full verification workflow in [run 33293108945](https://github.com/ncolesummers/quote-reels-pipeline/actions/runs/33293108945)
 
 ## Failures and observability evidence
 
